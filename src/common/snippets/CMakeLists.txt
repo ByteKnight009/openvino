@@ -39,7 +39,7 @@ ov_add_clang_format_target(${TARGET_NAME}_clang FOR_TARGETS ${TARGET_NAME})
 
 ov_mark_target_as_cc(${TARGET_NAME})
 
-if(ENABLE_FUNCTIONAL_TESTS)
+if(ENABLE_TESTS OR ENABLE_FUNCTIONAL_TESTS)
     add_subdirectory(tests)
 endif()
 
